@@ -1,0 +1,70 @@
+RED TEAM AUTOMATION TRAINING SYSTEM - END USER LICENSE AGREEMENT
+
+Copyright (c) 2026 Ojas Satardekar. All rights reserved.
+
+Contact: ojas191025@gmail.com
+
+This End User License Agreement ("EULA") is a legal agreement between you (the "Licensee") and Ojas Satardekar ("Licensor") for the Red Team Automation Training System software product, which includes computer software, associated media, printed materials, and online or electronic documentation ("SOFTWARE").
+
+GRANT OF LICENSE
+Licensor grants Licensee a non-exclusive, non-transferable, perpetual license to use the SOFTWARE for Licensee's internal business purposes only. This license is for one user on multiple devices owned or controlled by Licensee.
+
+OWNERSHIP
+The SOFTWARE is licensed, not sold. Licensor retains all right, title, and interest, including all copyright, patent, trade secret, and other intellectual property rights, in and to the SOFTWARE. This EULA does not grant Licensee any rights to trademarks or service marks of Licensor.
+
+RESTRICTIONS
+Licensee shall not:
+   a) Copy, modify, adapt, translate, or create derivative works of the SOFTWARE except as expressly permitted in writing by Licensor
+   b) Reverse engineer, decompile, disassemble, or otherwise attempt to discover the source code of the SOFTWARE
+   c) Rent, lease, lend, sell, sublicense, assign, distribute, publish, transfer, or otherwise make available the SOFTWARE to any third party
+   d) Remove, alter, or obscure any proprietary notices, labels, or marks from the SOFTWARE
+   e) Use the SOFTWARE for any illegal or unauthorized purpose
+   f) Use the SOFTWARE to develop a competing product or service
+   g) Use the SOFTWARE in any manner that exceeds the scope of the license granted herein
+
+PERMITTED USES
+Licensee may:
+   a) Install and use the SOFTWARE on multiple devices owned or controlled by Licensee
+   b) Make one backup copy of the SOFTWARE for archival purposes only
+   c) Use the SOFTWARE for authorized security testing on systems Licensee owns or has explicit written permission to test
+
+TERMINATION
+Without prejudice to any other rights, Licensor may terminate this EULA immediately without notice if Licensee fails to comply with any term or condition of this EULA. Upon termination, Licensee must cease all use of the SOFTWARE and destroy all copies, full or partial, of the SOFTWARE.
+
+DISCLAIMER OF WARRANTY
+The SOFTWARE is provided "AS IS" without warranty of any kind. LICENSOR DISCLAIMS ALL WARRANTIES, EITHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. Licensor does not warrant that the SOFTWARE will meet Licensee's requirements or that operation of the SOFTWARE will be uninterrupted or error-free.
+
+LIMITATION OF LIABILITY
+IN NO EVENT SHALL LICENSOR BE LIABLE FOR ANY SPECIAL, INCIDENTAL, INDIRECT, OR CONSEQUENTIAL DAMAGES WHATSOEVER (INCLUDING, WITHOUT LIMITATION, DAMAGES FOR LOSS OF BUSINESS PROFITS, BUSINESS INTERRUPTION, LOSS OF BUSINESS INFORMATION, OR ANY OTHER PECUNIARY LOSS) ARISING OUT OF THE USE OF OR INABILITY TO USE THE SOFTWARE, EVEN IF LICENSOR HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. IN NO EVENT SHALL LICENSOR'S TOTAL LIABILITY TO LICENSEE FOR ALL DAMAGES EXCEED THE AMOUNT PAID BY LICENSEE FOR THE SOFTWARE.
+
+INDEMNIFICATION
+Licensee agrees to indemnify, defend, and hold harmless Licensor from and against any and all claims, liabilities, damages, losses, costs, expenses, or fees (including reasonable attorneys' fees) arising from Licensee's use of the SOFTWARE in violation of this EULA or applicable law.
+
+PAYMENT TERMS
+In consideration for this license, Licensee agrees to pay Licensor the one-time fee of Rs. 2,500 (Indian Rupees Two Thousand Five Hundred Only). This fee is non-refundable and does not entitle Licensee to any future updates or support unless separately agreed in writing.
+
+SUPPORT
+Licensor may, at its sole discretion, provide technical support for the SOFTWARE. Any such support does not extend Licensor's obligations beyond those stated in this EULA.
+
+GOVERNING LAW
+This EULA shall be governed by and construed in accordance with the laws of India. Any dispute arising under or in connection with this EULA shall be subject to the exclusive jurisdiction of the courts in India.
+
+ENTIRE AGREEMENT
+This EULA constitutes the entire agreement between Licensee and Licensor regarding the use of the SOFTWARE and supersedes all prior agreements and understandings, whether written or oral.
+
+SEVERABILITY
+If any provision of this EULA is held to be unenforceable or invalid, that provision shall be enforced to the maximum extent possible, and the remaining provisions shall remain in full force and effect.
+
+WAIVER
+No failure or delay by Licensor in exercising any right shall operate as a waiver thereof. No waiver by Licensor shall be effective unless in writing.
+
+ACCEPTANCE
+By installing, copying, or otherwise using the SOFTWARE, Licensee acknowledges that they have read this EULA, understand it, and agree to be bound by its terms. If Licensee does not agree to the terms of this EULA, Licensor is unwilling to license the SOFTWARE, and Licensee must not install or use the SOFTWARE.
+
+CONTACT INFORMATION
+For license inquiries, permissions, or any questions regarding this EULA, please contact:
+
+Ojas Satardekar
+Email: ojas191025@gmail.com
+
+-- END OF LICENSE --

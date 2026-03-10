@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+pythonenv*
+
+# Virtual Environment
+redteam_env/
+myenv/
+env/
+
+# Databases and Indexes
+*.db
+*.db-journal
+*.index
+chroma_redteam/
+chroma_data/
+
+# Logs and Results
+*.log
+*.csv
+attack_results_*.json
+attack_result_*.json
+training_examples.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db

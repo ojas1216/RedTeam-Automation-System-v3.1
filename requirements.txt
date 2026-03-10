@@ -1,0 +1,60 @@
+# Core ML and Vector Libraries
+sentence-transformers==2.2.2
+faiss-cpu==1.7.4
+chromadb==0.4.18
+scikit-learn==1.3.0
+numpy==1.24.3
+torch==2.0.1
+
+# LLM Clients
+ollama==0.1.6
+google-generativeai==0.3.2
+
+# Network and Security Tools
+python-nmap==0.7.1
+paramiko==3.3.1
+impacket==0.10.0
+ldap3==2.9.1
+requests==2.31.0
+urllib3==2.0.4
+
+# Data Processing
+pandas==2.0.3
+pyyaml==6.0
+jsonschema==4.18.4
+python-dotenv==1.0.0
+
+# Web Scraping and OSINT
+beautifulsoup4==4.12.2
+feedparser==6.0.10
+lxml==4.9.3
+cssselect==1.2.0
+
+# Database
+sqlite3-fts4==1.0.0
+
+# Concurrency and Performance
+concurrent-futures==3.1.1
+multiprocess==0.70.15
+
+# Utilities
+tqdm==4.65.0
+colorama==0.4.6
+tabulate==0.9.0
+termcolor==2.3.0
+humanfriendly==10.0
+
+# Logging and Debugging
+loguru==0.7.2
+rich==13.5.2
+
+# Testing (Optional)
+pytest==7.4.0
+pytest-cov==4.1.0
+
+# Windows-specific (if on Windows)
+pywin32==306 ; platform_system == "Windows"
+wmi==1.5.1 ; platform_system == "Windows"
+
+# MacOS-specific (if on macOS)
+pyobjc==9.2 ; platform_system == "Darwin"
