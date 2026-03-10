@@ -83,59 +83,62 @@ The following files and folders are auto-generated when you run the system:
 ### Step 2: Install System Dependencies
 
 For Ubuntu/Debian systems:
-~~~bash
+```bash
 sudo apt-get update
 sudo apt-get install -y python3 python3-pip python3-venv nmap masscan whois dnsutils git curl wget
-~~~
+```
 
 For CentOS/RHEL systems:
-~~~bash
+```bash
 sudo yum install -y python3 python3-pip nmap whois bind-utils git curl wget
-~~~
+```
 
 For macOS systems:
-~~~bash
+```bash
 brew install python3 nmap masscan whois git curl wget
-~~~
+```
 
 ### Step 3: Python Environment Setup
 
 Create a virtual environment:
-~~~bash
+```bash
 python3 -m venv redteam_env
-
+```
 Activate the virtual environment:
 
 On Linux/macOS:
+```bash
 source redteam_env/bin/activate
-
+```
 On Windows:
+```bash
 redteam_env\Scripts\activate
-
+```
 Upgrade pip:
+```bash
 pip install --upgrade pip
-~~~
+```
 
 ### Step 4: Install Python Dependencies
 
 Create a file named requirements.txt with the content provided at the end of this document.
 
 Then run:
-~~~bash
+```bash
 pip install -r requirements.txt
-~~~
+```
 ### Step 5: LLM Setup (Optional but Recommended)
 
 Ollama Installation (Linux/macOS):
-~~~bash
+```bash
 curl -fsSL https://ollama.ai/install.sh | sh
-~~~
+```
 
 Pull required models:
-~~~bash
+```bash
 ollama pull llama3.2:3b
 ollama pull mistral
-~~~
+```
 
 
 Gemini API Setup:
@@ -152,28 +155,28 @@ Gemini API Setup:
 The system works with available tools. For best results, install:
 
 Python tools:
-~~~bash
+```bash
 pip install theHarvester shodan censys impacket crackmapexec
-~~~
+```
 
 Go tools (requires Go):
-~~~bash
+```bash
 go install -v github.com/OWASP/Amass/v3/...@master
 go install -v github.com/projectdiscovery/naabu/v2/cmd/naabu@latest
-~~~
+```
 
 Rust tools (requires Rust):
-~~~bash
+```bash
 cargo install rustscan
-~~~
+```
 
 
 Metasploit (Linux):
-~~~bash
+```bash
 curl https://raw.githubusercontent.com/rapid7/metasploit-omnibus/master/config/templates/metasploit-framework-wrappers/msfupdate.erb > msfinstall
 chmod 755 msfinstall
 sudo ./msfinstall
-~~~
+```
 
 
 
@@ -181,16 +184,16 @@ sudo ./msfinstall
 
 ### Initial Launch
 Make sure your virtual environment is activated:
-~~~bash
+```bash
 source redteam_env/bin/activate  (Linux/macOS)
 or
 redteam_env\Scripts\activate     (Windows)
-~~~
+```
 
 Run the trainer:
-~~~bash
+```bash
 python red_team_trainer.py
-~~~
+```
 
 
 On first run, the system will:
@@ -218,7 +221,7 @@ export <format>     - Export results (json or csv)
 exit                - Quit
 
 ### Command Examples
-~~~bash
+```bash
 redteam> attack 192.168.1.100
 redteam> recon example.com
 redteam> exploit 10.0.0.50
@@ -230,7 +233,7 @@ redteam> techniques reconnaissance
 redteam> history
 redteam> export csv
 redteam> exit
-~~~
+```
 
 ## Attack Phases
 
@@ -332,36 +335,36 @@ To force an update manually, use the update command.
 ### Issue: Module not found errors
 
 Solution: Install missing dependencies
-~~~bash
+```bash
 pip install -r requirements.txt --upgrade
-~~~
+```
 ### Issue: Tools not detected
 
 Solution: Check if tool is installed
-~~~bash
+```bash
 which nmap  (Linux/macOS)
 where nmap  (Windows)
-~~~
+```
 
 If not installed, install it:
-~~~bash
+```bash
 sudo apt-get install nmap  (Ubuntu)
-~~~
+```
 
 ### Issue: SQLite database locked
 
 Solution: Remove and recreate
-~~~bash
+```bash
 rm red_team_knowledge.db
-~~~
+```
 The system will recreate it on next run
 
 ### Issue: Out of memory during large scans
 
 Solution: Edit .env file and reduce parallel workers
-~~~bash
+```bash
 MAX_WORKERS=2
-~~~
+```
 
 ### Issue: Gemini API not working
 
@@ -380,7 +383,7 @@ Check that the phase name matches exactly (case sensitive)
 ## Verifying Installation
 
 Run this test to verify everything is working:
-~~~bash
+```bash
 python -c "
 import sys
 print('Python version:', sys.version)
@@ -405,7 +408,7 @@ try:
     print('OK python-nmap')
 except: print('MISSING python-nmap')
 "
-~~~
+```
 
 ## Security and Legal Notice
 
